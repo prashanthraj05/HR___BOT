@@ -1,0 +1,156 @@
+{
+    "employees": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "skills": ["Python", "React", "AWS"],
+        "experience_years": 5,
+        "projects": ["E-commerce Platform", "Healthcare Dashboard"],
+        "availability": "available",
+        "domains": ["ecommerce", "healthcare"],
+        "certifications": ["AWS Certified Developer"]
+      },
+      {
+        "id": 2,
+        "name": "Michael Rodriguez",
+        "skills": ["Machine Learning", "scikit-learn", "Docker"],
+        "experience_years": 4,
+        "projects": ["Patient Risk Prediction", "Retail Analytics"],
+        "availability": "available",
+        "domains": ["healthcare", "retail"],
+        "certifications": []
+      },
+      {
+        "id": 3,
+        "name": "Priya Menon",
+        "skills": ["Java", "Spring Boot", "MySQL"],
+        "experience_years": 6,
+        "projects": ["Loan Management System", "FinTech API Gateway"],
+        "availability": "busy",
+        "domains": ["fintech"],
+        "certifications": ["Oracle Certified Java Programmer"]
+      },
+      {
+        "id": 4,
+        "name": "Daniel Kim",
+        "skills": ["React Native", "TypeScript", "Firebase"],
+        "experience_years": 3,
+        "projects": ["Mobile Shopping App", "Health Tracker"],
+        "availability": "available",
+        "domains": ["ecommerce", "healthcare"],
+        "certifications": []
+      },
+      {
+        "id": 5,
+        "name": "Fatima Noor",
+        "skills": ["Python", "PyTorch", "NLP"],
+        "experience_years": 5,
+        "projects": ["Chatbot for Banking", "Text Summarizer"],
+        "availability": "available",
+        "domains": ["fintech", "ai"],
+        "certifications": ["DeepLearning.AI NLP"]
+      },
+      {
+        "id": 6,
+        "name": "Ravi Teja",
+        "skills": ["Node.js", "Express", "MongoDB"],
+        "experience_years": 4,
+        "projects": ["HR Management Portal", "Travel Booking System"],
+        "availability": "busy",
+        "domains": ["enterprise", "ecommerce"],
+        "certifications": []
+      },
+      {
+        "id": 7,
+        "name": "Linda Martinez",
+        "skills": ["Angular", "Java", "Docker"],
+        "experience_years": 6,
+        "projects": ["Healthcare Scheduler", "Banking CRM"],
+        "availability": "available",
+        "domains": ["healthcare", "fintech"],
+        "certifications": []
+      },
+      {
+        "id": 8,
+        "name": "Amit Deshmukh",
+        "skills": ["GCP", "Kubernetes", "Terraform"],
+        "experience_years": 7,
+        "projects": ["Cloud Migration", "EHR System"],
+        "availability": "available",
+        "domains": ["cloud", "healthcare"],
+        "certifications": ["GCP Associate Engineer"]
+      },
+      {
+        "id": 9,
+        "name": "Emily Zhao",
+        "skills": ["TensorFlow", "ML", "Computer Vision"],
+        "experience_years": 6,
+        "projects": ["X-ray Image Classifier", "E-commerce Image Tagger"],
+        "availability": "available",
+        "domains": ["healthcare", "ai"],
+        "certifications": []
+      },
+      {
+        "id": 10,
+        "name": "Mohammed Asif",
+        "skills": ["AWS", "DevOps", "CI/CD"],
+        "experience_years": 5,
+        "projects": ["Infra Automation", "Dockerized Microservices"],
+        "availability": "busy",
+        "domains": ["cloud", "infra"],
+        "certifications": ["AWS DevOps Engineer"]
+      },
+      {
+        "id": 11,
+        "name": "Sneha Kapoor",
+        "skills": ["Flutter", "Firebase", "UI/UX"],
+        "experience_years": 3,
+        "projects": ["Event Booking App", "Medical Reminder App"],
+        "availability": "available",
+        "domains": ["healthcare", "mobile"],
+        "certifications": []
+      },
+      {
+        "id": 12,
+        "name": "Jason Lee",
+        "skills": ["Next.js", "React", "GraphQL"],
+        "experience_years": 4,
+        "projects": ["Job Portal", "Healthcare UI Dashboard"],
+        "availability": "available",
+        "domains": ["healthcare", "web"],
+        "certifications": []
+      },
+      {
+        "id": 13,
+        "name": "Megha Sinha",
+        "skills": ["SQL", "Data Analysis", "PowerBI"],
+        "experience_years": 5,
+        "projects": ["HR Analytics", "Insurance Dashboard"],
+        "availability": "available",
+        "domains": ["insurance", "enterprise"],
+        "certifications": ["Microsoft Data Analyst"]
+      },
+      {
+        "id": 14,
+        "name": "Carlos Gutierrez",
+        "skills": ["Go", "Docker", "REST APIs"],
+        "experience_years": 6,
+        "projects": ["Payment Gateway", "Hospital Integration System"],
+        "availability": "available",
+        "domains": ["fintech", "healthcare"],
+        "certifications": []
+      },
+      {
+        "id": 15,
+        "name": "Namrata Joshi",
+        "skills": ["Python", "LangChain", "Vector DBs"],
+        "experience_years": 4,
+        "projects": ["HR Chatbot", "Legal QA Bot"],
+        "availability": "available",
+        "domains": ["ai", "enterprise"],
+        "certifications": ["LangChain Expert Bootcamp"]
+      }
+    ]
+  }
+  
+ 
