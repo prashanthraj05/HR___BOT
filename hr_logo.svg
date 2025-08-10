@@ -1,0 +1,29 @@
+<svg width="256" height="256" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HR Bot mark">
+  <defs>
+    <linearGradient id="og1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="og2" x1="0" y1="0.2" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#ffd6a3"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <filter id="glo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect rx="112" ry="112" x="16" y="16" width="480" height="480" fill="#0b1224" />
+  <path d="M120 392c-40-30-64-78-64-132 0-94 76-170 170-170 47 0 89 19 120 49l-48 48c-19-19-46-31-75-31-58 0-106 48-106 106 0 30 12 57 31 75l-28 55z" fill="url(#og1)" filter="url(#glo)"/>
+  <g transform="translate(246,128)">
+    <rect x="0" y="0" rx="28" ry="28" width="220" height="200" fill="url(#og2)" filter="url(#glo)"/>
+    <rect x="96" y="-28" rx="8" ry="8" width="28" height="28" fill="#fb923c"/>
+    <circle cx="72" cy="92" r="18" fill="#0b1224"/>
+    <circle cx="148" cy="92" r="18" fill="#0b1224"/>
+    <rect x="84" y="136" width="52" height="16" rx="8" fill="#0b1224"/>
+  </g>
+</svg>
+
